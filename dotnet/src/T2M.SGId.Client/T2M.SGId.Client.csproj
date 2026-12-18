@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>T2M.SGId.Client</PackageId>
+    <Description>Integração entre sistemas (M2M) da T2M: token client_credentials do SGId com cache e clientes tipados das APIs de integração do DataCore e do SGId.</Description>
+    <PackageTags>t2m;sgid;datacore;m2m;client-credentials</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\T2M.SGId.Authentication\T2M.SGId.Authentication.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <InternalsVisibleTo Include="T2M.SGId.Client.Tests" />
+  </ItemGroup>
+
+</Project>

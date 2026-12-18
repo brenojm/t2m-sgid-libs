@@ -1,0 +1,71 @@
+{
+  "port": 5300,
+  "tokenTtlSeconds": 3600,
+  "clientTokenTtlSeconds": 3600,
+  "clients": {
+    "intranet": {
+      "name": "INTRANET",
+      "id": "ec2f49bf-b05a-4ca7-aca6-e60126b2a208",
+      "secret": "segredo-local-intranet",
+      "returnUrl": "http://intranet.t2m.localhost:5173/callback",
+      "grants": { "DATACORE": ["DATACORE_SYS_USUARIOS_READ"] }
+    },
+    "sga": {
+      "name": "SGA",
+      "id": "117be420-b390-4e50-ae8a-7fede1bc31e2",
+      "secret": "segredo-local-sga",
+      "returnUrl": "http://sga.t2m.localhost:5174/callback",
+      "grants": { "DATACORE": ["DATACORE_SYS_USUARIOS_READ", "DATACORE_SYS_CLIENTES_READ"] }
+    },
+    "datacore": { "name": "DATACORE", "id": "9e0b4157-0000-4000-8000-00000000d0c0", "secret": "-", "returnUrl": "http://localhost/" },
+    "sgid": { "name": "SGID", "id": "5a1d0000-0000-4000-8000-000000005a1d", "secret": "-", "returnUrl": "http://localhost/" }
+  },
+  "users": {
+    "ana": {
+      "id": 101,
+      "nome": "Ana Teste",
+      "email": "ana.teste@t2mlab.com",
+      "matricula": "0088-000101",
+      "roles": {
+        "INTRANET": ["INTRANET_COLABORADOR", "INTRANET_ADMIN"],
+        "SGA": ["SGA_COLABORADOR", "SGA_GESTOR", "SGA_ADMIN"]
+      }
+    },
+    "bruno": {
+      "id": 102,
+      "nome": "Bruno Só Intranet",
+      "email": "bruno.teste@t2mlab.com",
+      "matricula": "0088-000102",
+      "roles": { "INTRANET": ["INTRANET_COLABORADOR"] }
+    },
+    "carla": {
+      "id": 103,
+      "nome": "Carla Só SGA",
+      "email": "carla.teste@t2mlab.com",
+      "matricula": "0088-000103",
+      "roles": { "SGA": ["SGA_COLABORADOR"] }
+    }
+  },
+  "dataCore": {
+    "usuarios": [
+      { "nome": "Ana Teste", "email": "ana.teste@t2mlab.com", "matricula": "0088-000101" },
+      { "nome": "Bruno Só Intranet", "email": "bruno.teste@t2mlab.com", "matricula": "0088-000102" },
+      { "nome": "Carla Só SGA", "email": "carla.teste@t2mlab.com", "matricula": "0088-000103" }
+    ],
+    "clientes": [
+      {
+        "nome": "Cliente Local",
+        "contratos": [
+          {
+            "nome": "Contrato de Teste",
+            "descricao": "Gerado pelo SGId de teste",
+            "dataInicio": "2026-01-01T00:00:00",
+            "dataFim": null,
+            "gestores": [{ "nome": "Ana Teste", "email": "ana.teste@t2mlab.com" }]
+          }
+        ]
+      }
+    ],
+    "cargos": [{ "nome": "Analista", "niveis": [{ "descricao": "Pleno" }] }]
+  }
+}

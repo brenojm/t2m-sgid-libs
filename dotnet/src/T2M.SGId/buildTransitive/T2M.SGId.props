@@ -1,0 +1,12 @@
+<Project>
+  <!--
+    Usings globais dos pacotes T2M.SGId.*: atributos, extensões de claims e clientes ficam
+    disponíveis sem "using" em cada arquivo. Para desligar, defina
+    <T2MSGIdGlobalUsings>false</T2MSGIdGlobalUsings> no .csproj da aplicação.
+  -->
+  <ItemGroup Condition="'$(T2MSGIdGlobalUsings)' != 'false'">
+    <Using Include="T2M.SGId.Authentication" />
+    <Using Include="T2M.SGId.Login" />
+    <Using Include="T2M.SGId.Client" />
+  </ItemGroup>
+</Project>

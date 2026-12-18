@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>T2M.SGId</PackageId>
+    <Description>Login do SGId, validação de token e integração com o DataCore para APIs ASP.NET Core da T2M, em duas linhas: AddSGId e UseSGId.</Description>
+    <PackageTags>t2m;sgid;datacore;authentication;login;sso</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\T2M.SGId.Authentication\T2M.SGId.Authentication.csproj" />
+    <ProjectReference Include="..\T2M.SGId.Login\T2M.SGId.Login.csproj" />
+    <ProjectReference Include="..\T2M.SGId.Client\T2M.SGId.Client.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="buildTransitive\T2M.SGId.props" Pack="true" PackagePath="buildTransitive\" />
+    <InternalsVisibleTo Include="T2M.SGId.Tests" />
+  </ItemGroup>
+
+</Project>

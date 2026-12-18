@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+
+    <!-- Versão única para todos os pacotes T2M.SGId.* -->
+    <Version>0.3.0</Version>
+    <Authors>T2M</Authors>
+    <Company>T2M</Company>
+    <PackageProjectUrl>https://dev.azure.com/t2m-lab/T2M%20-%20Projetos</PackageProjectUrl>
+  </PropertyGroup>
+</Project>

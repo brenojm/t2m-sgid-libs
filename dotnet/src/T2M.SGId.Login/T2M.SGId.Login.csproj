@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>T2M.SGId.Login</PackageId>
+    <Description>Login do SGId concluído no servidor para APIs ASP.NET Core: endpoints de login, callback, usuário atual e logout, cookie de sessão HttpOnly e proteção contra CSRF.</Description>
+    <PackageTags>t2m;sgid;login;sso;cookie</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\T2M.SGId.Authentication\T2M.SGId.Authentication.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <InternalsVisibleTo Include="T2M.SGId.Login.Tests" />
+  </ItemGroup>
+
+</Project>

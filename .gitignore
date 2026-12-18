@@ -1,0 +1,21 @@
+# Gerados
+dotnet/artifacts/
+*.nupkg
+*.tgz
+bin/
+obj/
+dist/
+node_modules/
+TestResults/
+coverage/
+
+# Chaves do SGId falso (geradas localmente)
+**/.keys/
+
+# Editor / SO
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
